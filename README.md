@@ -83,6 +83,9 @@ The project includes visualizations for customer churn distribution, senior citi
 This analysis helps understand customer churn behavior and highlights important factors associated with customer retention.
 
 The findings can help businesses develop better customer retention strategies, improve customer satisfaction, and reduce customer churn.
+## 📊 Project Dashboard
+
+[Click Here to View Customer Churn Analysis PDF](Customer%20Churn%20Analysis.pdf)
 
 ## 👨‍💻 Author
 
